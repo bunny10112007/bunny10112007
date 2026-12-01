@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/bunnyos-intro.svg" width="100%" alt="BunnyOS v2.0 animated boot sequence — Swapnil Kaliya" />
+  <img src="assets/bunnyos-intro.svg" width="100%" alt="BunnyOS v3.0 animated boot sequence — Swapnil Kaliya" />
   <a href="https://github.com/bunny10112007?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-38BDF8?style=for-the-badge&amp;logo=github&amp;labelColor=08111f" alt="Explore repositories"/></a>
-  <img src="https://img.shields.io/badge/BUNNYOS-v2.0-22D3EE?style=for-the-badge&amp;labelColor=08111f" alt="BunnyOS v2.0"/>
+  <img src="https://img.shields.io/badge/BUNNYOS-v3.0-22D3EE?style=for-the-badge&amp;labelColor=08111f" alt="BunnyOS v3.0"/>
 </div>
 
 ## `01 > whoami`
@@ -21,16 +21,22 @@ Engineering student exploring practical AI, backend systems and developer workfl
 
 <br clear="all"/>
 
-## `02 > env --tech-stack`
+## `02 > launch --portfolio`
+
+**BunnyOS V3 interactive terminal portfolio** — command shell, project directory and public GitHub system monitor. [View source](./docs/index.html). The hosted site becomes available when GitHub Pages is enabled.
+
+## `02a > env --tech-stack`
 
 <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,react,nodejs,aws,sqlite,git,github&amp;theme=dark" alt="Languages and tools used across projects"/>
 
 ## `03 > ls ./projects`
 
 <table>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/bunny10112007/LedgerSense">LedgerSense</a></h3><p>AI-assisted Indian tax auditing, invoice analysis and bank reconciliation.</p><code>Python · FastAPI · FinTech</code></td><td width="50%" valign="top"><h3><a href="https://github.com/bunny10112007/SilentFIx">SilentFix</a></h3><p>AI-assisted troubleshooting with controlled execution and cloud sandboxing.</p><code>Python · TypeScript · AWS</code></td></tr>
-<tr><td valign="top"><h3><a href="https://github.com/satwik-kumar/WEAVE">WEAVE</a></h3><p>Collaborative engineering knowledge assistant; repository ingestion contribution.</p><code>Python · FastAPI · Graphs</code></td><td valign="top"><h3><a href="https://github.com/bunny10112007/Velocita_Racing">Velocita Racing</a></h3><p>Reconstructed frontend for a Formula Student racing team website.</p><code>React · JavaScript · MUI</code></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/bunny10112007/LedgerSense"><img src="docs/covers/LedgerSense.svg" alt="LedgerSense cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/LedgerSense">LedgerSense</a></h3><p>AI-assisted Indian tax auditing, invoice analysis and bank reconciliation.</p><code>Python · FastAPI · FinTech</code></td><td width="50%" valign="top"><a href="https://github.com/bunny10112007/SilentFIx"><img src="docs/covers/SilentFIx.svg" alt="SilentFix cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/SilentFIx">SilentFix</a></h3><p>AI-assisted troubleshooting with controlled execution and cloud sandboxing.</p><code>Python · TypeScript · AWS</code></td></tr>
+<tr><td valign="top"><h3><a href="https://github.com/satwik-kumar/WEAVE">WEAVE</a></h3><p>Collaborative engineering knowledge assistant; repository ingestion contribution.</p><code>Python · FastAPI · Graphs</code></td><td valign="top"><a href="https://github.com/bunny10112007/Velocita_Racing"><img src="docs/covers/Velocita_Racing.svg" alt="Velocita Racing cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/Velocita_Racing">Velocita Racing</a></h3><p>Reconstructed frontend for a Formula Student racing team website.</p><code>React · JavaScript · MUI</code></td></tr>
 </table>
+
+[BaselineX](https://github.com/bunny10112007/BaselineX) · [Explore project covers](./docs/covers)
 
 See repository histories for upstream credits and collaborators.
 
