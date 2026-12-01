@@ -1,0 +1,46 @@
+name: BunnyOS contribution graphics
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bunnyos.yml'
+permissions:
+  contents: write
+concurrency:
+  group: bunnyos-graphics
+  cancel-in-progress: false
+jobs:
+  graphics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate 3D skyline
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Generate Pac-Man animation
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+      - name: Generate public dashboard
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/github_stats.py
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/skyline.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+          test -s dist/github-stats.svg
+      - name: Publish BunnyOS graphics
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: bunnyos-graphics
+          publish_dir: ./dist
+          enable_jekyll: false
