@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/bunnyos-intro.svg" width="100%" alt="Swapnil Kaliya — developer portfolio" />
+  <img src="assets/developer-header.svg" width="100%" alt="Swapnil Kaliya — developer portfolio" />
   <br/>
   <a href="https://github.com/bunny10112007?tab=repositories">Repositories</a> · <a href="./docs/index.html">Portfolio source</a> · <a href="#03--selected-work">Selected work</a>
 </div>
