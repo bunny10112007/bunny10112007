@@ -27,13 +27,13 @@ langs = collections.Counter(r['language'] for r in repos if r['language'] and no
 esc = html.escape
 parts = ['''<svg xmlns="http://www.w3.org/2000/svg" width="920" height="218" viewBox="0 0 920 218" role="img">
 <title>Public repository statistics</title>
-<rect x="1" y="1" width="918" height="216" rx="12" fill="#0d1117" stroke="#303d38" stroke-width="2"/>
-<path d="M1 39 H919" stroke="#303d38"/>
-<g font-family="monospace"><text x="25" y="26" fill="#39ff88" font-size="14">$ git status --dashboard</text>
+<rect x="1" y="1" width="918" height="216" rx="12" fill="#08111f" stroke="#25435e" stroke-width="2"/>
+<path d="M1 39 H919" stroke="#25435e"/>
+<g font-family="monospace"><text x="25" y="26" fill="#38bdf8" font-size="14">$ git status --dashboard</text>
 <text x="895" y="26" text-anchor="end" fill="#8b949e" font-size="12">PUBLIC / OWNED REPOS</text>''']
 for x, label, val in [(26,'REPOSITORIES',len(repos)),(333,'STARS RECEIVED',stars),(640,'FORKS RECEIVED',forks)]:
-    parts.append(f'<text x="{x}" y="73" fill="#8b949e" font-size="13">{label}</text><text x="{x}" y="117" fill="#39ff88" font-size="38" font-weight="bold">{val}</text>')
-parts.append('<path d="M25 139 H895" stroke="#303d38"/><text x="25" y="164" fill="#8b949e" font-size="12">PRIMARY LANGUAGES BY NON-FORK REPOSITORY COUNT</text>')
+    parts.append(f'<text x="{x}" y="73" fill="#8b949e" font-size="13">{label}</text><text x="{x}" y="117" fill="#38bdf8" font-size="38" font-weight="bold">{val}</text>')
+parts.append('<path d="M25 139 H895" stroke="#25435e"/><text x="25" y="164" fill="#8b949e" font-size="12">PRIMARY LANGUAGES BY NON-FORK REPOSITORY COUNT</text>')
 summary = '  /  '.join(f'{k}: {v}' for k,v in langs.most_common(4)) or 'No language data yet'
 parts.append(f'<text x="25" y="192" fill="#d0d7de" font-size="14">{esc(summary)}</text></g></svg>')
 Path('dist').mkdir(exist_ok=True)
