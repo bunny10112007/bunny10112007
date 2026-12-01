@@ -1,79 +1,75 @@
 <div align="center">
-  <img src="assets/bunnyos-intro.svg" width="100%" alt="BunnyOS v3.0 animated boot sequence — Swapnil Kaliya" />
-  <a href="https://github.com/bunny10112007?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-38BDF8?style=for-the-badge&amp;logo=github&amp;labelColor=08111f" alt="Explore repositories"/></a>
-  <img src="https://img.shields.io/badge/BUNNYOS-v3.0-22D3EE?style=for-the-badge&amp;labelColor=08111f" alt="BunnyOS v3.0"/>
+  <img src="assets/bunnyos-intro.svg" width="100%" alt="Swapnil Kaliya — developer portfolio" />
+  <br/>
+  <a href="https://github.com/bunny10112007?tab=repositories">Repositories</a> · <a href="./docs/index.html">Portfolio source</a> · <a href="#03--selected-work">Selected work</a>
 </div>
 
-## `01 > whoami`
+## 01 / About
 
-<img align="right" src="assets/cyber-bunny.svg" width="180" alt="Cyber Bunny mascot"/>
-
-```text
-user       : Swapnil Kaliya
-handle     : bunny10112007
-education  : MSRIT '30
-location   : Bengaluru, India
-focus      : AI / Backend / Developer Tools
-mission    : Build reliable, useful systems.
-```
+**Engineering student · MSRIT ’30 · Bengaluru, India**
 
 Engineering student exploring practical AI, backend systems and developer workflows. I enjoy turning hackathon ideas into testable software.
 
-<br clear="all"/>
+## 02 / Portfolio
 
-## `02 > launch --portfolio`
+**Interactive developer workspace** — command shell, project directory and public GitHub system monitor. [View source](./docs/index.html). The hosted site becomes available when GitHub Pages is enabled.
 
-**BunnyOS V3 interactive terminal portfolio** — command shell, project directory and public GitHub system monitor. [View source](./docs/index.html). The hosted site becomes available when GitHub Pages is enabled.
-
-## `02a > env --tech-stack`
+### Tools & technologies
 
 <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,react,nodejs,aws,sqlite,git,github&amp;theme=dark" alt="Languages and tools used across projects"/>
 
-## `03 > ls ./projects`
+## 03 / Selected work
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://github.com/bunny10112007/LedgerSense"><img src="docs/covers/LedgerSense.svg" alt="LedgerSense cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/LedgerSense">LedgerSense</a></h3><p>AI-assisted Indian tax auditing, invoice analysis and bank reconciliation.</p><code>Python · FastAPI · FinTech</code></td><td width="50%" valign="top"><a href="https://github.com/bunny10112007/SilentFIx"><img src="docs/covers/SilentFIx.svg" alt="SilentFix cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/SilentFIx">SilentFix</a></h3><p>AI-assisted troubleshooting with controlled execution and cloud sandboxing.</p><code>Python · TypeScript · AWS</code></td></tr>
-<tr><td valign="top"><h3><a href="https://github.com/satwik-kumar/WEAVE">WEAVE</a></h3><p>Collaborative engineering knowledge assistant; repository ingestion contribution.</p><code>Python · FastAPI · Graphs</code></td><td valign="top"><a href="https://github.com/bunny10112007/Velocita_Racing"><img src="docs/covers/Velocita_Racing.svg" alt="Velocita Racing cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/Velocita_Racing">Velocita Racing</a></h3><p>Reconstructed frontend for a Formula Student racing team website.</p><code>React · JavaScript · MUI</code></td></tr>
+<tr><td valign="top"><a href="https://github.com/satwik-kumar/WEAVE"><img src="docs/covers/WEAVE.svg" alt="WEAVE project cover" width="100%"/></a><h3><a href="https://github.com/satwik-kumar/WEAVE">WEAVE</a></h3><p>Collaborative engineering knowledge assistant; repository ingestion contribution.</p><code>Python · FastAPI · Graphs</code></td><td valign="top"><a href="https://github.com/bunny10112007/Velocita_Racing"><img src="docs/covers/Velocita_Racing.svg" alt="Velocita Racing cover" width="100%"/></a><h3><a href="https://github.com/bunny10112007/Velocita_Racing">Velocita Racing</a></h3><p>Reconstructed frontend for a Formula Student racing team website.</p><code>React · JavaScript · MUI</code></td></tr>
 </table>
 
 [BaselineX](https://github.com/bunny10112007/BaselineX) · [Explore project covers](./docs/covers)
 
 See repository histories for upstream credits and collaborators.
 
-## `04 > cat achievements.log`
+## 04 / Highlights
 
-```text
-2026
- ├─ [TOP 4] Hacktoberfest Hackday Bengaluru '26
- │          IEEE CIS RITB · Team LedgerSense
- └─ [BUILD] WEAVE · Repository ingestion contribution
-```
+**2026 · Top 4 Finalist — Hacktoberfest Hackday Bengaluru**  
+IEEE CIS RITB · Team LedgerSense
 
-## `05 > git status --dashboard`
+**2026 · WEAVE**  
+Collaborative contribution to repository ingestion.
+
+## 05 / GitHub activity
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/bunny10112007/bunny10112007/output/github-stats.svg" width="100%" alt="Automatically updated public repository statistics"/>
+<img src="https://raw.githubusercontent.com/bunny10112007/bunny10112007/bunnyos-graphics/github-stats.svg" width="100%" alt="Automatically updated public repository statistics"/>
 </div>
 
-## `06 > render skyline --3d`
+<details>
+<summary>3D contribution skyline</summary>
+<br/>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/bunny10112007/bunny10112007/bunnyos-graphics/skyline.svg" width="100%" alt="3D contribution skyline — generated by GitHub Actions"/>
 </div>
 
-## `07 > play pacman --contrib`
+</details>
+
+<details>
+<summary>Pac-Man contribution animation</summary>
+<br/>
 
 <div align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bunny10112007/bunny10112007/bunnyos-graphics/pacman-contribution-graph.svg"/><img src="https://raw.githubusercontent.com/bunny10112007/bunny10112007/bunnyos-graphics/pacman-contribution-graph-dark.svg" width="100%" alt="Animated Pac-Man contribution graph"/></picture>
 </div>
 
+</details>
+
 <details><summary>Classic contribution snake</summary>
 <img src="https://raw.githubusercontent.com/bunny10112007/bunny10112007/output/snake-dark.svg" width="100%" alt="Contribution snake"/>
 </details>
 
-## `08 > connect --github`
+---
 
 <div align="center">
 <a href="https://github.com/bunny10112007?tab=repositories">Explore repositories</a>
-<p><code>system online · ready to build. █</code></p>
+<p><sub>Build with purpose · Learn by doing</sub></p>
 </div>
